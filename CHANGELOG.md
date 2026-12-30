@@ -13,6 +13,13 @@ versions follow semantic versioning once a version is tagged.
   refusals), written from the README and the exported API. Documentation
   only: no code or API change, so the version stays at 0.1.0.
 
+### Changed
+
+- `Project.toml` now carries a `description` and `license = "MPL-2.0"`, and a
+  `[compat]` bound for the test extra `Test` as well as for `SHA` and
+  `julia`, matching the ExactCounts.jl pilot template. Metadata only: no API
+  change, so the version stays at 0.1.0 rather than taking a minor bump.
+
 ## [0.1.0] - untagged
 
 The current `Project.toml` version, set in commit history as "0.1.0
